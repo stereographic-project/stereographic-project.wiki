@@ -10,14 +10,14 @@
 - **[💬 FAQ](https://github.com/stereographic-project/stereographic-project/wiki/FAQ)**
 - **[⚙️ Mise en place](https://github.com/stereographic-project/stereographic-project/wiki/Setting-up) (start here)**
 
-## 👨‍🎓 Main
+## 👨‍🎓 Principal
 
 - **[❌ BIENTÔT](SOON)**
 
-## 🧙‍♂️ Advanced
+## 🧙‍♂️ Configuration avancée
 
 - **[❌ BIENTÔT](SOON)**
 
-## 👷‍♂️ Developers
+## 👷‍♂️ Développeurs
 
 - **[⚖️ Licence](https://github.com/stereographic-project/stereographic-project/blob/main/LICENSE)**
