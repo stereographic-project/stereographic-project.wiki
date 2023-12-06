@@ -3,4 +3,21 @@
 
 ***
 
-ACCUEIL
+## 👨‍🏫 Base
+
+- **[🏠 Accueil](https://github.com/stereographic-project/stereographic-project/wiki/Home)**
+- **[🔧 Configuration](https://github.com/stereographic-project/stereographic-project/wiki/Configuration)**
+- **[💬 FAQ](https://github.com/stereographic-project/stereographic-project/wiki/FAQ)**
+- **[⚙️ Mise en place](https://github.com/stereographic-project/stereographic-project/wiki/Setting-up) (start here)**
+
+## 👨‍🎓 Main
+
+- **[❌ BIENTÔT](SOON)**
+
+## 🧙‍♂️ Advanced
+
+- **[❌ BIENTÔT](SOON)**
+
+## 👷‍♂️ Developers
+
+- **[⚖️ Licence](https://github.com/stereographic-project/stereographic-project/blob/main/LICENSE)**
