@@ -5,10 +5,10 @@
 
 ## 👨‍🏫 Base
 
-- **[🏠 Accueil](https://github.com/stereographic-project/stereographic-project/wiki/Home)**
-- **[🔧 Configuration](https://github.com/stereographic-project/stereographic-project/wiki/Configuration)**
-- **[💬 FAQ](https://github.com/stereographic-project/stereographic-project/wiki/FAQ)**
-- **[⚙️ Mise en place](https://github.com/stereographic-project/stereographic-project/wiki/Setting-up) (start here)**
+- **[🏠 Accueil](https://github.com/stereographic-project/stereographic-project/wiki/Home-fr-FR)**
+- **[🔧 Configuration](https://github.com/stereographic-project/stereographic-project/wiki/Configuration-fr-FR)**
+- **[💬 FAQ](https://github.com/stereographic-project/stereographic-project/wiki/FAQ-fr-FR)**
+- **[⚙️ Mise en place](https://github.com/stereographic-project/stereographic-project/wiki/Setting-up-fr-FR) (start here)**
 
 ## 👨‍🎓 Principal
 
